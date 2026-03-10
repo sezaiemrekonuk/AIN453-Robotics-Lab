@@ -1,0 +1,115 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+bin/
+lib/
+lib64/
+include/
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# virtualenv
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PyInstaller
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# PyCharm IDE
+.idea/
+# VS Code
+.vscode/
+# Spyder project settings
+.spyderproject
+.spyderworkspace
+# Rope project settings
+.ropeproject
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# dotenv
+.env
+.env.*
+
+# ROS build/log directories
+build_isolated/
+devel_isolated/
+devel/
+install/
+logs/
+catkin_ws/
+.catkin_tools/
+.rosinstall
+
+# Duckietown specific
+duckietown/token.yaml
+duckietown/config.yaml
+duckietown/logs/
+duckietown/data/
+duckietown/cache/
+duckietown/secrets/
+.duckietown/
+.launchpad/
+
+# ROS-generated messages
+msg_gen/
+srv_gen/
+action_gen/
+cmake-build-*/
+
+# Misc
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
